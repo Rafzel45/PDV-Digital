@@ -1,0 +1,66 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+
+#monkey{
+    background-color: black;
+    border: solid 3px white;
+    padding: 20px auto;
+    margin: 20px;
+    width: 70%;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15% ;
+}
+
+.oo{
+    font-size: 4.5em;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+#papum{
+    margin: 17px;
+    padding: 12px;
+    color: white;
+    background-color: black;
+}
+
+.crack{
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 15px auto;
+    color: white;
+    background-color: black;
+}
+
+.crack:focus{
+    box-shadow: -4px 0px 6px rgb(255, 255, 255);
+    background-color: white;
+    color:black
+}
+
+.coluna {
+  display: flex;
+  flex-direction: column; 
+  flex-wrap: wrap;        
+  height: 150px;          
+  color: white;
+  width: 100%;         
+}
+
+.quack {
+  width: 50%;            
+  padding: 6px 0;         
+  box-sizing: border-box;
+  background-color: black;
+}
+
+.quack:not(:last-child){
+    margin-bottom: 8px;
+
+}
